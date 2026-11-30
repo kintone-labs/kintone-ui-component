@@ -335,7 +335,7 @@ let exportDialog;
       return html`
         <span
           class="kuc-dialog__first-dummy"
-          tabIndex="0"
+          tabindex="0"
           @focus="${this._handleFocusFirstDummy}"
         ></span>
         <div
@@ -379,7 +379,7 @@ let exportDialog;
         </div>
         <span
           class="kuc-dialog__last-dummy"
-          tabIndex="0"
+          tabindex="0"
           @focus="${this._handleFocusLastDummy}"
         ></span>
         <div class="kuc-dialog__mask"></div>
