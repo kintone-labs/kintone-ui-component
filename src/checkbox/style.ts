@@ -69,6 +69,7 @@ export const CHECKBOX_CSS = `
     border-width: 1px;
     border-style: solid;
     padding: 4px 0 0 4px;
+    box-sizing: border-box;
   }
   .kuc-checkbox__group__select-menu__item {
     margin-bottom: 4px;
