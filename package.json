@@ -8,7 +8,8 @@
   },
   "license": "MIT",
   "engines": {
-    "node": ">=24.22.3"
+    "node": ">=24.24.0",
+    "pnpm": ">=12.28.0"
   },
   "repository": {
     "type": "git",
@@ -40,34 +41,34 @@
     "actionlint": "node-actionlint"
   },
   "devDependencies": {
-    "@babel/core": "^8.0.1",
-    "@babel/preset-env": "^8.0.2",
-    "@cybozu/eslint-config": "^26.0.0",
+    "@babel/core": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "@cybozu/eslint-config": "^26.3.0",
     "@open-wc/testing": "^5.0.0",
-    "@storybook/addon-a11y": "^10.5.5",
-    "@storybook/web-components-vite": "^10.5.5",
+    "@storybook/addon-a11y": "^11.0.3",
+    "@storybook/web-components-vite": "^11.0.3",
     "@types/mocha": "^10.0.10",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "@web/test-runner": "^1.0.0",
+    "@web/test-runner": "^1.0.1",
     "babel-loader": "^10.1.1",
     "babel-plugin-polyfill-corejs3": "1.0.0",
-    "chromatic": "^18.1.0",
+    "chromatic": "^18.18.0",
     "deepmerge": "^4.3.1",
-    "eslint": "^10.8.0",
-    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint": "^10.16.0",
+    "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-kuc-v1": "file:eslint-plugin-kuc-v1",
     "node-actionlint": "^1.2.2",
-    "prettier": "^3.9.6",
-    "storybook": "^10.5.5",
+    "prettier": "^3.10.2",
+    "storybook": "^11.0.3",
     "ts-loader": "^9.6.2",
-    "tslib": "^2.8.1",
+    "tslib": "^2.9.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "webpack": "^5.109.2",
-    "webpack-cli": "^7.2.2"
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3"
   },
   "dependencies": {
-    "core-js": "^3.49.0",
+    "core-js": "^3.51.0",
     "lit": "^3.3.3",
-    "uuid": "^14.0.1"
+    "uuid": "^14.0.3"
   }
 }

@@ -16,8 +16,8 @@
     "@mdx-js/react": "^3.1.1",
     "clsx": "^2.1.1",
     "prism-react-renderer": "^2.4.1",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.2"
@@ -35,6 +35,7 @@
     ]
   },
   "engines": {
-    "node": ">=24.22.3"
+    "node": ">=24.24.0",
+    "pnpm": ">=12.28.0"
   }
 }
