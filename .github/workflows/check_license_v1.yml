@@ -85,6 +85,9 @@ jobs:
           author: github-actions[bot] <github-actions[bot]@users.noreply.github.com>
           branch: bot-auto-update-LICENSE_${{ github.run_id }}-${{ github.run_attempt }}
           base: ${{ github.head_ref }}
+          # Commit only LICENSE. Other changed files (for example .npmrc with the
+          # Takumi Guard token) must not go into the PR.
+          add-paths: LICENSE
           title: Auto Update LICENSE file
           body: ''
 
