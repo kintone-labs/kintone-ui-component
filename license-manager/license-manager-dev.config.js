@@ -96,6 +96,7 @@ const config = {
       "natural-compare",
       "netmask",
       "unrs-resolver",
+      "oxc-resolver",
       "doctrine",
       "puppeteer-core",
       "boolbase",

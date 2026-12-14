@@ -40,7 +40,7 @@ export const BASE_ERROR_CSS = `
     background-color: #e74c3c;
     color: #ffffff;
     margin: 8px 0px;
-    word-break: break-all;
+    overflow-wrap: anywhere;
     white-space: normal;
   }
   .kuc-base-error__error[hidden] {

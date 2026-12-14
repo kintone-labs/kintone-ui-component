@@ -39,13 +39,13 @@ jobs:
 
       - name: Analyze and extract prod licenses
         run: |
-          pnpm license-manager analyze -c ./license-manager/license-manager-prod.config.js
-          pnpm license-manager extract -c ./license-manager/license-manager-prod.config.js
+          pnpm --config.verify-deps-before-run=false license-manager analyze -c ./license-manager/license-manager-prod.config.js
+          pnpm --config.verify-deps-before-run=false license-manager extract -c ./license-manager/license-manager-prod.config.js
 
       - name: Analyze and extract dev licenses
         run: |
-          pnpm license-manager analyze -c ./license-manager/license-manager-dev.config.js
-          pnpm license-manager extract -c ./license-manager/license-manager-dev.config.js
+          pnpm --config.verify-deps-before-run=false license-manager analyze -c ./license-manager/license-manager-dev.config.js
+          pnpm --config.verify-deps-before-run=false license-manager extract -c ./license-manager/license-manager-dev.config.js
 
       - name: Generate licenses file
         id: generate_licenses
@@ -85,6 +85,9 @@ jobs:
           author: github-actions[bot] <github-actions[bot]@users.noreply.github.com>
           branch: bot-auto-update-LICENSE_${{ github.run_id }}-${{ github.run_attempt }}
           base: ${{ github.head_ref }}
+          # Commit only LICENSE. Other changed files (for example .npmrc with the
+          # Takumi Guard token) must not go into the PR.
+          add-paths: LICENSE
           title: Auto Update LICENSE file
           body: ''
 
