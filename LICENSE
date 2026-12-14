@@ -29,7 +29,7 @@ Licenses for Third-Party Libraries
 
 core-js
 repository: git+https://github.com/zloirock/core-js.git
-version: 3.49.0
+version: 3.51.0
 license: MIT
 Copyright (c) 2013–2025 Denis Pushkarev (zloirock.ru)
 Copyright (c) 2025–2026 CoreJS Company (core-js.io)
@@ -90,7 +90,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 uuid
 repository: https://github.com/uuidjs/uuid.git
-version: 14.0.1
+version: 14.0.3
 license: MIT
 The MIT License (MIT)
 
